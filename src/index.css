@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Hanken Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom palette matching the Nordic Studio / Artistic Flair specification */
+  --color-primary: #FF3B00;
+  --color-on-primary: #0A0A0A;
+  --color-primary-container: #1E1E1E;
+  --color-on-primary-container: #FF3B00;
+  --color-background: #0A0A0A;
+  --color-on-background: #F0F0F0;
+  --color-surface-container-lowest: #0A0A0A;
+  --color-surface-container-low: #121212;
+  --color-surface-container: #181818;
+  --color-surface-container-high: #222222;
+  --color-surface-container-highest: #2D2D2D;
+  --color-on-surface: #F0F0F0;
+  --color-on-surface-variant: #A0A0A0;
+  --color-outline: #444444;
+  --color-outline-variant: #333333;
+  --color-secondary: #888888;
+  --color-on-secondary: #0A0A0A;
+  --color-secondary-container: #1A1A1A;
+  --color-on-secondary-container: #CCCCCC;
+  --color-inverse-surface: #F0F0F0;
+  --color-surface-dim: #111111;
+  --color-surface-bright: #222222;
+  --color-surface-tint: #FF3B00;
+  --color-error: #E53E3E;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #3B1616;
+  --color-on-error-container: #FF8888;
+}
+
+@layer utilities {
+  .tech-gradient {
+    background: linear-gradient(135deg, rgba(255, 59, 0, 0.08) 0%, rgba(20, 20, 20, 1) 100%);
+  }
+  .glow-hover:hover {
+    box-shadow: 0 0 20px rgba(255, 59, 0, 0.3);
+    border-color: #FF3B00;
+  }
+  .glass-card {
+    background: rgba(20, 20, 20, 0.75);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+

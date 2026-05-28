@@ -1,0 +1,6 @@
+{
+  "name": "TechCore Systems",
+  "description": "High-Performance Computing Specialists e-commerce application showcasing premium laptops with live specifications configurator, responsive filters catalog, and secure checkout workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
